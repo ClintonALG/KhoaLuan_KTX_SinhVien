@@ -1,0 +1,48 @@
+# Tài liệu/báo cáo lớn (giữ ngoài git)
+*.docx
+*.pdf
+*.pptx
+
+# Biến môi trường & thông tin nhạy cảm
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Các repo git con cũ (không đưa lịch sử lồng nhau vào repo gốc)
+dorm_app/.git
+ql-ktx/.git
+
+# Dependencies và build artifacts
+**/node_modules/
+**/vendor/
+**/build/
+**/.dart_tool/
+**/.pub-cache/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/public/build/
+**/public/hot/
+**/bootstrap/cache/*.php
+**/storage/app/**
+!**/storage/app/.gitignore
+!**/storage/app/private/.gitignore
+!**/storage/app/public/.gitignore
+**/storage/framework/**
+!**/storage/framework/.gitignore
+!**/storage/framework/*/.gitignore
+**/storage/logs/**
+!**/storage/logs/.gitignore
+
+# Debug dumps
+dorm_app/api_responses.txt
+
+# Python / log / temp
+__pycache__/
+**/__pycache__/
+*.pyc
+*.log
+.DS_Store
+Thumbs.db

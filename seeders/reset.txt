@@ -1,0 +1,52 @@
+php artisan tinker
+
+> DB::table('transactions')->truncate(); DB::statement('ALTER SEQUENCE transactions_id_seq RESTART WITH 1;');
+
+> DB::table('payments')->truncate(); DB::statement('ALTER SEQUENCE payments_id_seq RESTART WITH 1;');
+
+> DB::table('bill_items')->truncate(); DB::statement('ALTER SEQUENCE bill_items_id_seq RESTART WITH 1;');
+
+> DB::table('refunds')->truncate(); DB::statement('ALTER SEQUENCE refunds_id_seq RESTART WITH 1;');
+
+> DB::table('service_usage_shares')->truncate(); DB::statement('ALTER SEQUENCE service_usage_shares_id_seq RESTART WITH
+1;');
+
+> DB::table('service_usages')->truncate(); DB::statement('ALTER SEQUENCE service_usages_id_seq RESTART WITH 1;');
+
+> DB::table('bills')->truncate(); DB::statement('ALTER SEQUENCE bills_id_seq RESTART WITH 1;');
+
+> DB::table('contracts')->truncate(); DB::statement('ALTER SEQUENCE contracts_id_seq RESTART WITH 1;');
+
+> DB::table('bookings')->truncate(); DB::statement('ALTER SEQUENCE bookings_id_seq RESTART WITH 1;');
+
+> DB::table('repairs')->truncate(); DB::statement('ALTER SEQUENCE repairs_id_seq RESTART WITH 1;');
+
+> DB::table('reviews')->truncate(); DB::statement('ALTER SEQUENCE reviews_id_seq RESTART WITH 1;');
+
+> DB::table('favourites')->truncate(); DB::statement('ALTER SEQUENCE favourites_id_seq RESTART WITH 1;');
+
+> DB::table('notifications')->truncate(); DB::statement('ALTER SEQUENCE notifications_id_seq RESTART WITH 1;');
+
+> DB::table('room_amenities')->truncate(); DB::statement('ALTER SEQUENCE room_amenities_id_seq RESTART WITH 1;');
+
+> DB::table('room_services')->truncate(); DB::statement('ALTER SEQUENCE room_services_id_seq RESTART WITH 1;');
+
+> DB::table('room_images')->truncate(); DB::statement('ALTER SEQUENCE room_images_id_seq RESTART WITH 1;');
+
+> DB::table('rooms')->truncate(); DB::statement('ALTER SEQUENCE rooms_id_seq RESTART WITH 1;');
+
+> DB::table('floors')->truncate(); DB::statement('ALTER SEQUENCE floors_id_seq RESTART WITH 1;');
+
+> DB::table('amenities')->truncate(); DB::statement('ALTER SEQUENCE amenities_id_seq RESTART WITH 1;');
+
+> DB::table('services')->truncate(); DB::statement('ALTER SEQUENCE services_id_seq RESTART WITH 1;');
+
+> DB::table('user_branches')->truncate(); DB::statement('ALTER SEQUENCE user_branches_id_seq RESTART WITH 1;');
+
+> DB::table('students')->truncate(); DB::statement('ALTER SEQUENCE students_id_seq RESTART WITH 1;');
+
+> DB::table('branches')->truncate(); DB::statement('ALTER SEQUENCE branches_id_seq RESTART WITH 1;');
+
+> DB::table('users')->truncate(); DB::statement('ALTER SEQUENCE users_id_seq RESTART WITH 1;');
+
+>
